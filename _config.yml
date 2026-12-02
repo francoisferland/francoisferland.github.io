@@ -60,7 +60,8 @@ paginate: 3 # Necessary for posts to show up on home page.
 author:
     name    : "François Ferland"
     avatar  : "/assets/images/bio-photo.jpg"
-    bio     : "Assistant professor at Université de Sherbrooke, 
+    bio     : "Associate professor at Université de Sherbrooke,
+               vice-dean of education, Faculty of Engineering,
                robotics researcher at IntRoLab."
     uri     : "http://francoisferland.com"
 
